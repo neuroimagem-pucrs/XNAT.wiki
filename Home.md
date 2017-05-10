@@ -11,4 +11,4 @@ Tutorial XNAT
 ### 2.2 - [Mudar senha](https://github.com/neuroimagem-pucrs/XNAT/wiki/Mudar-senha)
 
 # 3.0 - XNAT Tópicos Avançados
-### 3.1 - [Arquivar uma sessão do Prearchive]
+### 3.1 - [Arquivar uma sessão do Prearchive](https://github.com/neuroimagem-pucrs/XNAT/wiki/Arquivar-uma-sess%C3%A3o-do-Prearchive)
