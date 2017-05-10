@@ -7,7 +7,7 @@ Tutorial XNAT
 
 # 2.0 - XNAT Básico
 
-### 2.1 - [Editar um sujeito]
+### 2.1 - [Editar um Sujeito](https://github.com/neuroimagem-pucrs/XNAT/wiki/Editar-um-sujeito)
 ### 2.2 - [Mudar senha]
 
 # 3.0 - XNAT Tópicos Avançados
