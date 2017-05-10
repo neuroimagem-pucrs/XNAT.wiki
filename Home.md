@@ -3,7 +3,7 @@ Tutorial XNAT
 # 1.0 - Acesso a projetos
 
 ### 1.1 - [Adicionando usuário a projetos](https://github.com/neuroimagem-pucrs/XNAT/wiki/Adicionando-usu%C3%A1rios-a-projetos)
-### 1.2 - [Pedindo acesso a projetos]
+### 1.2 - [Pedindo acesso a projetos](https://github.com/neuroimagem-pucrs/XNAT/wiki/Pedindo-acesso-a-projetos)
 
 # 2.0 - XNAT Básico
 
