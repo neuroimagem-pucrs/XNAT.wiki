@@ -13,6 +13,6 @@ Caso tenha alguma dúvida, entrar com contato com o Arthur (arthur.hoerlle@acad.
 ### 2.2 - [Editar um Sujeito já criado](https://github.com/neuroimagem-pucrs/XNAT/wiki/Editar-um-sujeito)
 ### 2.3 - [Arquivar uma sessão do Prearchive / Arquivando sessão de imagem no seu estudo](https://github.com/neuroimagem-pucrs/XNAT/wiki/Arquivar-uma-sess%C3%A3o-do-Prearchive)
 
-
-### 2.2 - [Mudar senha](https://github.com/neuroimagem-pucrs/XNAT/wiki/Mudar-senha)
+# 3.0 - XNAT Tópicos diversos
+### 3.1 - [Mudar senha](https://github.com/neuroimagem-pucrs/XNAT/wiki/Mudar-senha)
 
