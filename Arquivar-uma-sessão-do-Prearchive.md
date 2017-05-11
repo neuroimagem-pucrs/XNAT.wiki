@@ -5,4 +5,11 @@ Os arquivos que estão no Prearchive aparecem na janela 'Sessions'. Também é p
 O arquivo é marcado e a opção 'Review and Archive' é selecionada
 ![](https://cloud.githubusercontent.com/assets/26801013/25916701/00062056-359c-11e7-8add-d0ae5eca8da0.png)
 ![](https://cloud.githubusercontent.com/assets/26801013/25916703/010910b2-359c-11e7-9ee4-f8d282b4014b.png)
+
+**Verifique se todas as imagens foram enviadas corretamente**
+Veja se foram transferidos todos os exames e também foi transferido o número correto de imagens. 
+Caso houver algum problema, solicite ao tecnólogo a reenviar o exame ao XNAT. 
+
 Clique em 'Submit'. Ao voltar para o Prearchive o arquivo não deve estar mais na janela 'Sessions'.
+
+
