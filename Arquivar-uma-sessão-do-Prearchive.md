@@ -11,7 +11,19 @@ O arquivo é marcado e a opção 'Review and Archive' é selecionada
 **Verifique se todas as imagens foram enviadas corretamente**
 
 Veja se foram transferidos todos os exames e também foi transferido o número correto de imagens. 
+
 Caso houver algum problema, solicite ao tecnólogo a reenviar o exame ao XNAT. 
+
 Clique em 'Submit'. Ao voltar para o Prearchive o arquivo não deve estar mais na janela 'Sessions'.
+
+Após, verifique se o exame de imagem esta dentro da página do sujeito. Será um "Experiment"
+
+Clique no "Experiment"
+
+Clique em Upload Additional Files
+Faça o upload de uma cópia do Scan Log.
+
+Verifique no link "Manage Files" se foi realizado o upload do ScanLog
+
 
 
