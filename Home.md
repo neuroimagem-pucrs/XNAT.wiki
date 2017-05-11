@@ -1,9 +1,9 @@
 Tutorial XNAT
 
-Caso tenha alguma dúvida, entrar com contato com o Arthur (arthur.hoerlle@acad.pucrs.br)
+Caso tenha alguma dúvida, entrar com contato com a nossa equipe em (xnatinscer@gmail.com)
 
 # 1.0 - Acesso a projetos
-
+### 1.0 - Solicitar acesso ao XNAT - Criar um Estudo  
 ### 1.1 - [Adicionando usuário/pesquisador a um projeto](https://github.com/neuroimagem-pucrs/XNAT/wiki/Adicionando-usu%C3%A1rios-a-projetos)
 ### 1.2 - [Pedindo acesso a projetos](https://github.com/neuroimagem-pucrs/XNAT/wiki/Pedindo-acesso-a-projetos)
 
