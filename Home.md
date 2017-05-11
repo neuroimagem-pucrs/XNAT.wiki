@@ -10,7 +10,7 @@ Caso tenha alguma dúvida, entrar com contato com o Arthur (arthur.hoerlle@acad.
 # 2.0 - XNAT Básico
 
 ### 2.1 - [Criar um Sujeito / Participante do Estudo](https://github.com/neuroimagem-pucrs/XNAT/wiki/Criar-um-Sujeito)
-### 2.2 - [Editar um Sujeito](https://github.com/neuroimagem-pucrs/XNAT/wiki/Editar-um-sujeito)
+### 2.2 - [Editar um Sujeito já criado](https://github.com/neuroimagem-pucrs/XNAT/wiki/Editar-um-sujeito)
 ### 2.3 - [Arquivar uma sessão do Prearchive](https://github.com/neuroimagem-pucrs/XNAT/wiki/Arquivar-uma-sess%C3%A3o-do-Prearchive)
 
 
