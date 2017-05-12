@@ -16,9 +16,4 @@ Caso tenha alguma dúvida, entrar com contato com a nossa equipe em (xnatinscer@
 
 # 3.0 - XNAT Tópicos diversos
 ### 3.1 - [Mudar senha](https://github.com/neuroimagem-pucrs/XNAT/wiki/Mudar-senha)
-
-
-Traduzir esta página:
-http://cnda-help.wustl.edu/How+project+data+is+organized+in+the+CNDA
-
-
+### 3.2 - [Guia para novos estudos](https://github.com/neuroimagem-pucrs/XNAT/wiki/Guia-para-novos-estudos---Projetos)
