@@ -3,7 +3,7 @@ Na página inicial do XNAT, clique em 'New' e 'Subject'
 
 O campo 'Primary Project' será preenchido com o projeto que será adicionado o atual sujeito;
 
-O campo 'Subject's ID within this Project' é a identificação do sujeito. **NÃO ADICIONAR NOMES**
+O campo 'Subject's ID within this Project' é a identificação do sujeito. **NÃO COLOCAR NOMES**
 
 **O CAMPO DA DATA ESTÁ EM MÊS, DIA E ANO**
 ![](https://cloud.githubusercontent.com/assets/26801013/26068149/ef2afb5a-3972-11e7-83a9-322f600b11f1.png)
