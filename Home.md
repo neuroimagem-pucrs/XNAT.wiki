@@ -12,7 +12,7 @@ Caso tenha alguma dúvida, entrar com contato com a nossa equipe em (xnatinscer@
 ### 2.1 - [Criar um Sujeito / Participante do Estudo](https://github.com/neuroimagem-pucrs/XNAT/wiki/Criar-um-Sujeito---Participante-do-Estudo)
 ### 2.2 - [Editar um Sujeito já criado](https://github.com/neuroimagem-pucrs/XNAT/wiki/Editar-um-sujeito)
 ### 2.3 - [Arquivar uma sessão do Prearchive / Arquivando sessão de imagem no seu estudo](https://github.com/neuroimagem-pucrs/XNAT/wiki/Arquivar-uma-sess%C3%A3o-do-Prearchive)
-### 2.4 - [*Upload de dados (não diretamente pelo equipamento de imagem)](https://github.com/neuroimagem-pucrs/XNAT/wiki/Upload-de-dados-(n%C3%A3o-diretamente-pelo-equipamento-de-imagem))
+### 2.4 - [Upload de dados (não diretamente pelo equipamento de imagem)](https://github.com/neuroimagem-pucrs/XNAT/wiki/Upload-de-dados-(n%C3%A3o-diretamente-pelo-equipamento-de-imagem))
 
 # 3.0 - XNAT Tópicos diversos
 ### 3.1 - [Mudar senha](https://github.com/neuroimagem-pucrs/XNAT/wiki/Mudar-senha)
