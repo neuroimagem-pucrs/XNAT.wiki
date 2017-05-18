@@ -14,7 +14,8 @@ Veja se foram transferidos todos os exames e também foi transferido o número c
 
 Caso houver algum problema, solicite ao tecnólogo a reenviar o exame ao XNAT. 
 
-Clique em 'Submit'. Ao voltar para o Prearchive o arquivo não deve estar mais na janela 'Sessions'.
+Clique em 'Submit'. Aguarde a transferência dos dados. Isto poderá demorara alguns minutos dependendo do número de imagens. 
+Ao voltar para o Prearchive o arquivo não deve estar mais na janela 'Sessions'.
 
 Após, verifique se o exame de imagem esta dentro da página do sujeito. Será um "Experiment"
 
