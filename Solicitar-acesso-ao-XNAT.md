@@ -9,3 +9,5 @@ Os campos marcados com '*' devem ser preenchidos obrigatoriamente
 Preencha com suas informações e clique em 'Register'
 
 Você receberá um e-mail de confirmação.
+
+Aguarde até o pedido seja aprovado por nossa equipe. 
