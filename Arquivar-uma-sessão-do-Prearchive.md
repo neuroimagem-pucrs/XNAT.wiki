@@ -22,7 +22,7 @@ Após, verifique se o exame de imagem esta dentro da página do sujeito. Será u
 Clique no "Experiment"
 
 Clique em Upload Additional Files
-Faça o upload de uma cópia do Scan Log.
+Faça o upload de uma cópia do Scan Log (preferencialmente em formato PDF).
 
 Verifique no link "Manage Files" se foi realizado o upload do ScanLog
 
