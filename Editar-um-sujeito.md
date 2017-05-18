@@ -6,4 +6,4 @@ Faça as alterações e clique em 'Submit'
 ![](https://cloud.githubusercontent.com/assets/26801013/25915978/8a7e27d6-3599-11e7-8489-78190d72029d.png)
 **NÃO ADICIONAR NOMES**
 
-**PRIVACIDADE DOS DADOS DO PACIENTE**
+**MANTER A PRIVACIDADE DOS DADOS DO PACIENTE**
