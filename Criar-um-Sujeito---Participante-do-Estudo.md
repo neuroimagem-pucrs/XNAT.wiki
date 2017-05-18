@@ -11,3 +11,5 @@ O campo 'Subject's ID within this Project' é a identificação do sujeito. **N�
 Também preencher com outras informações relevantes ao seu projeto.
 
 Depois de preencher clique em 'Submit'
+
+** Caso queira algumas customizar as variáveis, entre e contato com a nossa equipe **
